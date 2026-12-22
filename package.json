@@ -1,0 +1,43 @@
+{
+  "name": "@ralphschuler/string-to-color",
+  "version": "0.1.0",
+  "description": "Turn a string into a stable six-digit CSS hex color.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test",
+    "prepack": "npm run build"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ralphschuler/string-to-color.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "color",
+    "hex",
+    "deterministic",
+    "avatar"
+  ],
+  "devDependencies": {
+    "typescript": "7.1.2"
+  }
+}
